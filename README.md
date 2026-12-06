@@ -43,5 +43,5 @@
 
 - LinkedIn: Add your LinkedIn profile URL here.
 - GitHub: https://github.com/kumardaspriyanshu52-gif
-- Email: Add your professional email address here.
+- Email: kumardaspriyanshu52@gmail.com.
 
