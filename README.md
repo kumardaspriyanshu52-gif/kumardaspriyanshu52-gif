@@ -45,3 +45,19 @@
 - GitHub: https://github.com/kumardaspriyanshu52-gif
 - Email: kumardaspriyanshu52@gmail.com.
 
+---
+
+## 🚀 Featured Project
+
+### Developer Ecosystem Portfolio
+
+A collection of my beginner-level development work, including Linux commands, Bash automation, Git and GitHub workflows, and REST API integration.
+
+- **Technologies:** Python, Bash, Linux, Git, GitHub, REST APIs, JSON
+- **Repository:** [DeveloperPortfolio](https://github.com/kumardaspriyanshu52-gif/DeveloperPortfolio)
+
+### Other Projects
+
+- **Shoe Selling Website:** [WEB-DEV-PROJECT](https://github.com/kumardaspriyanshu52-gif/WEB-DEV-PROJECT)
+- **BusBuddy:** College bus status UI design using Figma.
+
