@@ -41,7 +41,7 @@
 
 ## Connect With Me
 
-- LinkedIn: Add your LinkedIn profile URL here.
+- LinkedIn: https://www.linkedin.com/in/priyanshu-kumar-das-888801430/.
 - GitHub: https://github.com/kumardaspriyanshu52-gif
 - Email: kumardaspriyanshu52@gmail.com.
 
